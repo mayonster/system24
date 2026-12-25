@@ -1,25 +1,25 @@
 /**
- * @name system24
+ * @name system2077
  * @description a tui-style discord theme
- * @author refact0r
+ * @author mayonster
  * @version 0.1.0
  * @source https://github.com/refact0r/system24
  * @mode dark
- * @param bg_4 color #141414 background: panels
- * @param bg_3 color #1d1d1d background: secondary
- * @param bg_2 color #262626 background: buttons
- * @param bg_1 color #303030 background: buttons, pressed
- * @param text_1 color #eeeeee text: brightest
- * @param text_2 color #cecece text: headings
- * @param text_3 color #aeaeae text: normal
- * @param text_4 color #808080 text: icons and channels
- * @param text_5 color #484848 text: muted
- * @param border color #6f6f6f borders and hover
- * @param accent_1 color #c598e7 accent: links and text
- * @param accent_2 color #b589d6 accent: small elements
- * @param accent_3 color #a679c6 accent: buttons
- * @param accent_4 color #966ab5 accent: buttons, hovered
- * @param accent_5 color #875ca5 accent: buttons, pressed
+ * @param bg_4 color #020d22 background: panels
+ * @param bg_3 color #17003d background: secondary
+ * @param bg_2 color #17003d background: buttons
+ * @param bg_1 color #17003d background: buttons, pressed
+ * @param text_1 color #0098df text: brightest
+ * @param text_2 color #ff2e97 text: headings
+ * @param text_3 color #0098df text: normal
+ * @param text_4 color #fb32ff text: icons and channels
+ * @param text_5 color #0098df text: muted
+ * @param border color #1c1347 borders and hover
+ * @param accent_1 color #c832ff accent: links and text
+ * @param accent_2 color #ff2e97 accent: small elements
+ * @param accent_3 color #0098df accent: buttons
+ * @param accent_4 color #6e15ff accent: buttons, hovered
+ * @param accent_5 color #ee52c7 accent: buttons, pressed
  * @param labels switch on panel labels
  */
 :root {
@@ -37,7 +37,7 @@
   --background-code-deletion: #df7a9b33;
   --background-feedback-critical: #df7a9b33;
   --background-feedback-info: #35afc933;
-  --background-feedback-notification: #df7a9b;
+  --background-feedback-notification: #ff2e97;
   --background-feedback-positive: #3bb69333;
   --background-feedback-warning: #cbaa4b33;
   --background-mod-muted: var(--param-border)1a;
@@ -50,7 +50,7 @@
   --background-surface-high: var(--param-bg_3);
   --background-surface-higher: var(--param-bg_3);
   --background-surface-highest: var(--param-bg_3);
-  --badge-notification-background: #df7a9b;
+  --badge-notification-background: #ff2e97;
   --badge-primary-background: var(--param-accent_2);
   --badge-primary-border: var(--param-accent_2);
   --badge-primary-text: var(--param-bg_4);
@@ -108,7 +108,7 @@
   --control-critical-secondary-border-active: var(--param-border)1a;
   --control-critical-secondary-border-default: var(--param-border)1a;
   --control-critical-secondary-border-hover: var(--param-border)1a;
-  --control-critical-secondary-icon-active: #df7a9b;
+  --control-critical-secondary-icon-active: #ffd400;
   --control-critical-secondary-icon-default: #df7a9b;
   --control-critical-secondary-icon-hover: #df7a9b;
   --control-critical-secondary-text-active: #df7a9b;
@@ -312,10 +312,10 @@
   --text-link: var(--param-accent_1);
   --text-muted: var(--param-text_4);
   --text-overlay-light: var(--param-bg_4);
-  --text-status-dnd: #df7a9b;
-  --text-status-idle: #cbaa4b;
+  --text-status-dnd: #c6182c;
+  --text-status-idle: #846900;
   --text-status-offline: var(--param-text_4);
-  --text-status-online: #3bb693;
+  --text-status-online: #0b8146;
   --text-strong: var(--param-text_2);
   --text-subtle: var(--param-text_4);
   --textbox-markdown-syntax: var(--param-text_4);
@@ -348,10 +348,10 @@
 }
 
 /* The element rules. */
-@font-face { font-family: "DM Mono"; src: url("fonts/DMMono-Regular.ttf"); }
-@font-face { font-family: "DM Mono"; src: url("fonts/DMMono-Medium.ttf"); }
-@font-face { font-family: "gg sans"; src: local("DM Mono"); }
-@font-face { font-family: "gg sans mono"; src: local("DM Mono"); }
+@font-face { font-family: "Monaspace Krypton NF"; src: url("fonts/MonaspaceKryptonFrozen-Regular.ttf"); }
+@font-face { font-family: "Monaspace Krypton NF"; src: url("fonts/MonaspaceKryptonFrozen-Medium.ttf"); }
+@font-face { font-family: "gg sans"; src: local("Monaspace Krypton NF"); }
+@font-face { font-family: "gg sans mono"; src: local("Monaspace Krypton NF"); }
 
 /* Window backdrop: in system24 the gaps are the panels' own color, so only the borders separate them. */
 #workspace { background: var(--system24-bg-4); }
